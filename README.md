@@ -23,3 +23,11 @@ SWYNEX-Python-Automation-Tool/
 ├── data/
 │   └── sample_expenses.csv
 └── README.md
+```
+---
+
+## Author
+
+**Priyanshi Rastogi**  
+B.Tech in Computer Science and Engineering, IIIT Pune  
+- GitHub: [@priyanshirastogi08-cmd](https://github.com/priyanshirastogi08-cmd)
